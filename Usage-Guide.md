@@ -15,7 +15,7 @@ dependencies {
 }
 ```
 ### Examples
-Bellow is an example of recreating how Cacti will construct a tab group for a mod with three tabs.
+Below is an example of recreating how Cacti will construct a tab group for a mod with three tabs.
 ```java
 CactiAPI.categories()
 	.withTabGroup("simplemod")
@@ -25,7 +25,7 @@ CactiAPI.categories()
 ```
 The parameter into `withTabGroup` is the mod id and the class GreatModTabs' fields are the three CreativeTabs owned by the mod. It is recommended that the CactiAPI is used during the pre-initialization phase.
 
-Bellow is an example of a more advanced categorization that the Cacti API wouldn't do naturally.
+Below is an example of a more advanced categorization that the Cacti API wouldn't do naturally.
 ```java
 CactiAPI.categories()
 	.withCategory("bigmod")
